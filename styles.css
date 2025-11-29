@@ -1,4 +1,4 @@
-/* General */
+
 * {
   margin: 0;
   padding: 0;
@@ -12,7 +12,6 @@ body {
   line-height: 1.6;
 }
 
-/* Navbar */
 .navbar {
   background: #222;
   color: #fff;
@@ -62,7 +61,6 @@ h2 {
   margin-bottom: 20px;
 }
 
-/* Resume specific */
 .resume-header {
   display: flex;
   justify-content: space-between;
@@ -96,7 +94,6 @@ h2 {
   background: #f0f0f0;
 }
 
-/* Button */
 button.toggle-btn {
   padding: 8px 12px;
   border: none;
@@ -111,10 +108,10 @@ button.toggle-btn:hover {
   opacity: 0.9;
 }
 
-/* Footer */
 footer {
   text-align: center;
   font-size: 12px;
   padding: 10px;
   color: #777;
 }
+

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume - Sakshi S Kulal</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <h1>My Resume</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="resume-header">
+      <div>
+        <h2>Sakshi S Kulal</h2>
+        <p>Udupi, Karnataka</p>
+        <p>PIN: 574115</p>
+      </div>
+      <div>
+        <p><strong>Phone:</strong> 8197911794</p>
+        <p><strong>Email:</strong> sakshi.23cs131@sode-edu.in</p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/sakshiskulal" target="_blank">https://github.com/sakshiskulal</a></p>
+      </div>
+    </section>
+
+    <hr>
+
+    <section class="section">
+      <h2>Career Objective</h2>
+      <p>
+        To obtain a challenging position in Computer Science where I can apply my skills
+        in programming, web development and problem-solving, while contributing to organizational growth.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Education</h2>
+      <ul>
+        <li>
+          <strong>B.E. in Computer Science & Engineering</strong><br>
+          Shri Madhwa Vadiraja Institute of Technology and Management (SMVITM), Bantakal, Udupi<br>
+          Currently in Third Year
+        </li>
+        <li>
+          <strong>PUC (Science)</strong> – 93.5%<br>
+          SVH PU College, Innanje
+        </li>
+        <li>
+          <strong>SSLC</strong> – 91.36%<br>
+          SVH High School, Innanje
+        </li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Technical Skills</h2>
+      <button id="toggleSkillsBtn" class="toggle-btn">Show / Hide Skills</button>
+      <div id="skillsSection">
+        <ul>
+          <li><strong>Programming Languages:</strong> C, Java</li>
+          <li><strong>Web Technologies:</strong> HTML, CSS, JavaScript, React.js</li>
+          <li><strong>Databases:</strong> MySQL, SQLite</li>
+          <li><strong>Tools:</strong> VS Code, Git, GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Projects</h2>
+      <ul>
+        <li>
+          <strong>TruthLens – Fake News Detection System</strong><br>
+          A machine learning–based system that identifies misleading or fake news articles
+          by analyzing patterns in text datasets. Includes preprocessing, vectorization, 
+          model training and prediction modules. Aims to combat misinformation.
+        </li>
+        <li>
+          <strong>ApnaParivar – Family Management Application</strong><br>
+          A digital platform designed to help families store, access and manage 
+          personal data such as profiles, health details and important documents.
+          Built using web technologies with an easy-to-use UI.
+        </li>
+        <li>
+          <strong>EduSeatMap – Examination Seat Allotment System</strong><br>
+          A web-based system that automatically allots examination seats based on hall capacity,
+          student count and branch. Includes hall visualization, admin panel and student mapping.
+        </li>
+        <li>
+          <strong>Mangalore Airport Terminal Tracking System</strong><br>
+          A terminal management and passenger tracking system designed to improve the 
+          operational flow in airport premises. Built with front-end and database integration.
+        </li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Achievements & Activities</h2>
+      <ul>
+        <li>Participated in Hackathon events.</li>
+        <li>Joint Secretary of NSS Unit at SMVITM.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Personal Strengths</h2>
+      <ul>
+        <li>Good communication skills</li>
+        <li>Teamwork and leadership</li>
+        <li>Quick learner and self-motivated</li>
+        <li>Strong problem-solving ability</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> Sakshi S Kulal. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

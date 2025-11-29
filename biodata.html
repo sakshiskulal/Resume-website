@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bio-data - Sakshi S Kulal</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <h1>My Bio-data</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- Personal Details -->
+    <section class="section">
+      <h2>Personal Details</h2>
+      <table class="biodata-table">
+        <tr><th>Full Name</th><td>Sakshi S Kulal</td></tr>
+        <tr><th>Father's Name</th><td>Sathish Kulal</td></tr>
+        <tr><th>Mother's Name</th><td>Saroja Kulal</td></tr>
+        <tr><th>Date of Birth</th><td>04-06-2005</td></tr>
+        <tr><th>Gender</th><td>Female</td></tr>
+        <tr><th>Nationality</th><td>Indian</td></tr>
+        <tr><th>Marital Status</th><td>Single</td></tr>
+        <tr><th>Languages Known</th><td>Kannada, English,Hindi,Tulu</td></tr>
+        <tr><th>Address</th><td>Udupi, Karnataka </td></tr>
+        <tr><th>Contact Number</th><td>8197911794</td></tr>
+        <tr><th>Email</th><td>sakshi.23cs131@sode-edu.in</td></tr>
+      </table>
+    </section>
+
+    <!-- Educational Details -->
+    <section class="section">
+      <h2>Educational Details</h2>
+      <table class="biodata-table">
+        <tr>
+          <th>Course</th>
+          <th>Institute</th>
+          <th>Board / University</th>
+          <th>Status</th>
+          <th>Percentage / CGPA</th>
+        </tr>
+        <tr>
+          <td>B.E. in Computer Science & Engineering</td>
+          <td>Shri Madhwa Vadiraja Institute of Technology & Management (SMVITM), Bantakal, Udupi</td>
+          <td>[VTU]</td>
+          <td>Currently in Third Year</td>
+          <td>9.05</td>
+        </tr>
+        <tr>
+          <td>PUC (Science)</td>
+          <td>SVH PU College, Innanje</td>
+          <td>State Board</td>
+          <td>Completed</td>
+          <td>93.5%</td>
+        </tr>
+        <tr>
+          <td>SSLC</td>
+          <td>SVH High School, Innanje</td>
+          <td>State Board</td>
+          <td>Completed</td>
+          <td>91.36%</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section">
+      <h2>Technical Skills</h2>
+      <ul>
+        <li><strong>Programming Languages:</strong> C, Java</li>
+        <li><strong>Web Technologies:</strong> HTML, CSS, JavaScript, React.js</li>
+        <li><strong>Databases:</strong> MySQL, SQLite</li>
+        <li><strong>Tools:</strong> VS Code, Git, GitHub</li>
+      </ul>
+    </section>
+
+    <!-- Projects (Added because you requested change) -->
+    <section class="section">
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>TruthLens – Fake News Detection System</strong></li>
+        <li><strong>ApnaParivar – Family Management Application</strong></li>
+        <li><strong>EduSeatMap – Examination Seat Allotment System</strong></li>
+        <li><strong>Mangalore Airport Terminal Tracking System</strong></li>
+      </ul>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section">
+      <h2>Achievements & Activities</h2>
+      <ul>
+        <li>Participated in Hackathon events</li>
+        <li>Joint Secretary of NSS at SMVITM</li>
+      </ul>
+    </section>
+
+    <!-- Declaration -->
+    <section class="section">
+      <h2>Declaration</h2>
+      <p>I hereby declare that the information provided above is true and correct to the best of my knowledge.</p>
+      <br>
+      <p><strong>Place:</strong> Udupi</p>
+      <p><strong>Date:</strong> 29-11-2025</p>
+      <br>
+      <p><strong>Signature:</strong> Sakshi S Kulal</p>
+    </section>
+
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> Sakshi S Kulal. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
